@@ -10,6 +10,15 @@
     <img src="https://img.shields.io/badge/Flutter-Mobile%20App-02569B?style=flat-square&logo=flutter" alt="Flutter" />
     <img src="https://img.shields.io/badge/Multi--Chain-ETH%20%7C%20BSC%20%7C%20SOL%20%7C%20TRON-F59E0B?style=flat-square" alt="Multi-Chain" />
   </p>
+
+  <p>
+    <a href="https://github.com/LuckyTankBassi/HashGuardAuditor/releases/latest/download/HashGuard-Auditor-v1.0.2.apk">
+      <img src="https://img.shields.io/badge/Download_APK-v1.0.2-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+    </a>
+    <a href="https://github.com/LuckyTankBassi/HashGuardAuditor/releases">
+      <img src="https://img.shields.io/badge/GitHub_Releases-All_Versions-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
+    </a>
+  </p>
 </div>
 
 ---
