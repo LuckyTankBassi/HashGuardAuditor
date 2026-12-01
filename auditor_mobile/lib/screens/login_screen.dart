@@ -187,7 +187,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
                       Text(
-                        'PARTNER LOGIN',
+                        'AUDITOR ACCESS',
                         style: GoogleFonts.plusJakartaSans(
                           fontSize: 12,
                           fontWeight: FontWeight.w800,
@@ -197,7 +197,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       ),
                       const SizedBox(height: 18),
 
-                      // Identifier Field (Partner ID / Email)
+                      // Identifier Field (Email)
                       TextField(
                         controller: _identifierController,
                         keyboardType: TextInputType.emailAddress,
@@ -207,8 +207,8 @@ class _LoginScreenState extends State<LoginScreen> {
                           fontWeight: FontWeight.w500,
                         ),
                         decoration: const InputDecoration(
-                          labelText: 'Partner ID / Email',
-                          hintText: 'e.g. partner@777.com or AGENT ID',
+                          labelText: 'Email',
+                          hintText: 'e.g. auditor@hashguard.local',
                           prefixIcon: Icon(Icons.badge_outlined, color: AppTheme.primaryColor, size: 20),
                         ),
                       ),

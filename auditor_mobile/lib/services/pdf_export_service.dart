@@ -49,7 +49,7 @@ class PdfExportService {
 
   /// Generate a unique cryptographic verification fingerprint
   static String _generateDigitalSignature(AuditRecord record) {
-    final raw = '${record.txHash}_${record.timestamp.millisecondsSinceEpoch}_${record.amount}_777UGI';
+    final raw = '${record.txHash}_${record.timestamp.millisecondsSinceEpoch}_${record.amount}_HGAUDIT';
     final bytes = utf8.encode(raw);
     final digest = sha256.convert(bytes);
     return digest.toString().substring(0, 32).toUpperCase();
@@ -86,7 +86,7 @@ class PdfExportService {
                   ),
                   child: pw.Center(
                     child: pw.Text(
-                      '777',
+                      'HG',
                       style: pw.TextStyle(color: goldAccent, fontSize: 10, fontWeight: pw.FontWeight.bold),
                     ),
                   ),
@@ -311,7 +311,7 @@ class PdfExportService {
                               isFullPass
                                   ? 'Smart contract matches official Tether Treasury on ${record.networkName}. Recipient matches registered Admin Deposit Wallet with valid on-chain consensus.'
                                   : (isGenuine
-                                      ? 'Token is genuine USDT, but recipient address does NOT match your registered 777 Admin Wallet. Verify payout details before settling.'
+                                      ? 'Token is genuine USDT, but recipient address does NOT match your registered HashGuard Admin Wallet. Verify payout details before settling.'
                                       : 'CRITICAL ALERT: Token contract does NOT match official Tether (USDT). This transaction is a simulation, flash mint, or unauthorized counterfeit token.'),
                               style: pw.TextStyle(fontSize: 8, color: textDark),
                             ),

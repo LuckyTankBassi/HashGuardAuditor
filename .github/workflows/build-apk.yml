@@ -1,0 +1,58 @@
+name: Build & Release Android APK
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: "stable"
+          cache: true
+
+      - name: Install Flutter dependencies
+        working-directory: auditor_mobile
+        run: flutter pub get
+
+      - name: Build release APK
+        working-directory: auditor_mobile
+        run: flutter build apk --release
+
+      - name: Rename APK asset
+        run: cp auditor_mobile/build/app/outputs/flutter-apk/app-release.apk HashGuard-Auditor.apk
+
+      - name: Publish to GitHub Release
+        uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          name: "HashGuard Auditor ${{ github.ref_name }} (Android APK)"
+          body: |
+            ## HashGuard Auditor Mobile ${{ github.ref_name }}
+
+            Multi-chain crypto transaction & wallet auditor for Android (Ethereum, BSC, Solana & TRON).
+
+            - Opens directly to Verification (no Agent ID login required)
+            - Updated HashGuard Auditor branding & launcher icon
+            - Anti-Flash ID Shield & PDF audit dossier export
+
+            ### Direct Download
+            Download **`HashGuard-Auditor.apk`** from the **Assets** section below.
+          files: HashGuard-Auditor.apk

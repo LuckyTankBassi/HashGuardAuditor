@@ -12,8 +12,8 @@
   </p>
 
   <p>
-    <a href="https://github.com/LuckyTankBassi/HashGuardAuditor/releases/latest/download/HashGuard-Auditor-v1.0.2.apk">
-      <img src="https://img.shields.io/badge/Download_APK-v1.0.2-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+    <a href="https://github.com/LuckyTankBassi/HashGuardAuditor/releases/latest/download/HashGuard-Auditor.apk">
+      <img src="https://img.shields.io/badge/Download_APK-Latest-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
     </a>
     <a href="https://github.com/LuckyTankBassi/HashGuardAuditor/releases">
       <img src="https://img.shields.io/badge/GitHub_Releases-All_Versions-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
