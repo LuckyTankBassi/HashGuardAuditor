@@ -1,0 +1,21 @@
+  {
+  "name": "HashGuard Auditor",
+  "short_name": "HashGuard",
+  "description": "Instant Blockchain Transaction Verifier & Auditor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/hashguard-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/hashguard-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
